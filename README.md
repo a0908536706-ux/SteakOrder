@@ -8,9 +8,9 @@
 
 ## 執行畫面
 
-![主畫面](screenshots/main.png)
-
-![輸入錯誤時的提醒](screenshots/error.png)
+![主畫面](screenshots-main.png)
+![主畫面](screenshots-main2.png)
+![輸入錯誤時的提醒](screenshots-error.png)
 
 ## 功能
 
