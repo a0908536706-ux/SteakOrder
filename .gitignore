@@ -1,0 +1,17 @@
+# Maven 編譯產生的資料夾（不要上傳）
+target/
+
+# 程式執行時自動產生的訂單紀錄檔
+orders.csv
+
+# NetBeans 個人設定檔
+nbproject/private/
+nbactions.xml
+nb-configuration.xml
+
+# 其他常見的 IDE 與系統暫存檔
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
