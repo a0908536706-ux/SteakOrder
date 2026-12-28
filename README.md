@@ -4,7 +4,7 @@
 
 ## 操作影片
 
-[系統操作示範影片](https://drive.google.com/file/d/1ptc-mPGiscbHSjS8_BI3zdY88Nbug-ae/view?usp=drive_link))
+[系統操作示範影片](https://drive.google.com/file/d/1ptc-mPGiscbHSjS8_BI3zdY88Nbug-ae/view?usp=drive_link)
 
 ## 執行畫面
 
